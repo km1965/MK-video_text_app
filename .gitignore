@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Sorties de build
+build/
+dist/
+*.spec
+
+# Résidus MoviePy / exports de test
+*TEMP_MPY*
+*.log
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

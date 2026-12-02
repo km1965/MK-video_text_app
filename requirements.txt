@@ -1,0 +1,12 @@
+# Dépendances d'exécution — VideoText Studio Pro
+# Python conseillé : 3.13 (testé avec 3.13.7 ; 3.10+ devrait fonctionner)
+# Installation :
+#   py -3.13 -m venv .venv
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+moviepy==2.2.1
+numpy==2.5.4
+pillow==11.3.0
+customtkinter==6.0.0
+proglog==0.1.12
+imageio-ffmpeg==0.8.1

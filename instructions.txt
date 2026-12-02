@@ -1,0 +1,7 @@
+pip install moviepy
+python video_text_app.py
+Cliquez sur Parcourir... pour charger votre vidéo (.mp4, .mov, .avi, etc.).
+Écrivez votre texte dans la zone dédiée.
+Ajustez la taille, le contour (très utile en noir sur texte blanc pour rester lisible sur tout type d'image), les couleurs, la position et la durée.
+Cliquez sur Générer la vidéo. L'interface reste réactive pendant l'encodage grâce au traitement en arrière-plan (threading).
+(Astuce : si vous obtenez une erreur de police sur votre système, cliquez simplement sur Choisir... à côté du champ Police et sélectionnez n'importe quel fichier .ttf présent sur votre ordinateur.)[4][5]
